@@ -32,7 +32,8 @@ Notion 下載 pdf<br>
 - Week 15: Graph and Minimum Spanning Tree
   - https://github.com/Mars-Hayabusa3/11501_CS203A/blob/main/%E8%B3%87%E6%96%99%E7%B5%90%E6%A7%8B_-_Graph_and_Minimum_Spanning_Tree.pdf
 - Week 17: Graph: Shortest Path (Dijkstra & Bellman-Ford) + Arithmetic Tree
-  - https://github.com/Mars-Hayabusa3/11501_CS203A/blob/main/%E8%B3%87%E6%96%99%E7%B5%90%E6%A7%8B_-_Graph_-_Shortest_Path_(Dijkstra__Bellman-Ford)__Arithmetic_Tree.pdf 
+  - https://github.com/Mars-Hayabusa3/11501_CS203A/blob/main/%E8%B3%87%E6%96%99%E7%B5%90%E6%A7%8B_-_Graph_-_Shortest_Path_(Dijkstra__Bellman-Ford)__Arithmetic_Tree.pdf
+<br><br>
 <small>Week 04, 08 休假<small>
 <small>Week 09, 16 期中期末考<small>
 
