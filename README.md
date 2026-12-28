@@ -8,3 +8,6 @@
 - Notion 下載 pdf (預定)
 
 ## 作業
+- 作業一：個人網站
+  https://mars-hayabusa3.github.io/
+- 作業二：Hash Table
