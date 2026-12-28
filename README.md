@@ -5,22 +5,34 @@
 - This repo would be my learning base for the Data Structure course (course id: CS203A)
 
 ## 筆記
-<small>Notion 下載 pdf</small>
+Notion 下載 pdf<br>
+如果點進連結後顯示不出來，可以重新整理
 - Week 01: ABCs 1
--- https://github.com/Mars-Hayabusa3/11501_CS203A/blob/main/%E8%B3%87%E6%96%99%E7%B5%90%E6%A7%8B_-_%E5%85%83%E6%99%BA_-_ABCs.pdf
-- Week 02:
--- https://github.com/Mars-Hayabusa3/11501_CS203A/blob/main/%E8%B3%87%E6%96%99%E7%B5%90%E6%A7%8B_-_%E5%85%83%E6%99%BA_-_ABCs_2.pdf
-- Week 03: https://github.com/Mars-Hayabusa3/11501_CS203A/blob/main/%E8%B3%87%E6%96%99%E7%B5%90%E6%A7%8B_-_%E5%85%83%E6%99%BA_-_ABCs_2.pdf
-- Week 05: https://github.com/Mars-Hayabusa3/11501_CS203A/blob/main/%E8%B3%87%E6%96%99%E7%B5%90%E6%A7%8B_-_%E5%85%83%E6%99%BA_-_Array__Basic_Sort.pdf
-- Week 06:
-- Week 07:
-- Week 10:
-- Week 11:
-- Week 12:
-- Week 13:
-- Week 14:
-- Week 15:
-- Week 17:
+  - https://github.com/Mars-Hayabusa3/11501_CS203A/blob/main/%E8%B3%87%E6%96%99%E7%B5%90%E6%A7%8B_-_%E5%85%83%E6%99%BA_-_ABCs.pdf
+- Week 02: ABCs 2
+  - https://github.com/Mars-Hayabusa3/11501_CS203A/blob/main/%E8%B3%87%E6%96%99%E7%B5%90%E6%A7%8B_-_%E5%85%83%E6%99%BA_-_ABCs_2.pdf
+- Week 03: ABCs 3
+  - https://github.com/Mars-Hayabusa3/11501_CS203A/blob/main/%E8%B3%87%E6%96%99%E7%B5%90%E6%A7%8B_-_%E5%85%83%E6%99%BA_-_ABCs_3.pdf
+- Week 05: Array & Basic Sort
+  - https://github.com/Mars-Hayabusa3/11501_CS203A/blob/main/%E8%B3%87%E6%96%99%E7%B5%90%E6%A7%8B_-_%E5%85%83%E6%99%BA_-_Array__Basic_Sort.pdf
+- Week 06: Array & Linked List
+  - https://github.com/Mars-Hayabusa3/11501_CS203A/blob/main/%E8%B3%87%E6%96%99%E7%B5%90%E6%A7%8B_-_Array__Linked_List.pdf
+- Week 07: Linked List & Stack & Queue
+  - https://github.com/Mars-Hayabusa3/11501_CS203A/blob/main/%E8%B3%87%E6%96%99%E7%B5%90%E6%A7%8B_-_Linked_List_and_Stack.pdf 
+- Week 10: Hash & Dictionary
+  - https://github.com/Mars-Hayabusa3/11501_CS203A/blob/main/%E8%B3%87%E6%96%99%E7%B5%90%E6%A7%8B_-_Hash__Dictionary.pdf 
+- Week 11: Hash & Tree
+  - https://github.com/Mars-Hayabusa3/11501_CS203A/blob/main/%E8%B3%87%E6%96%99%E7%B5%90%E6%A7%8B_-_Hash__Tree.pdf 
+- Week 12: Tree 2
+  - https://github.com/Mars-Hayabusa3/11501_CS203A/blob/main/%E8%B3%87%E6%96%99%E7%B5%90%E6%A7%8B_-_Tree_2.pdf 
+- Week 13: Heap & Graph
+  - https://github.com/Mars-Hayabusa3/11501_CS203A/blob/main/%E8%B3%87%E6%96%99%E7%B5%90%E6%A7%8B_-_Heap__Graph.pdf 
+- Week 14: Graph 2
+  - https://github.com/Mars-Hayabusa3/11501_CS203A/blob/main/%E8%B3%87%E6%96%99%E7%B5%90%E6%A7%8B_-_Graph_2.pdf 
+- Week 15: Graph and Minimum Spanning Tree
+  - https://github.com/Mars-Hayabusa3/11501_CS203A/blob/main/%E8%B3%87%E6%96%99%E7%B5%90%E6%A7%8B_-_Graph_and_Minimum_Spanning_Tree.pdf
+- Week 17: Graph: Shortest Path (Dijkstra & Bellman-Ford) + Arithmetic Tree
+  - https://github.com/Mars-Hayabusa3/11501_CS203A/blob/main/%E8%B3%87%E6%96%99%E7%B5%90%E6%A7%8B_-_Graph_-_Shortest_Path_(Dijkstra__Bellman-Ford)__Arithmetic_Tree.pdf 
 <small>Week 04, 08 休假<small>
 <small>Week 09, 16 期中期末考<small>
 
