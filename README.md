@@ -4,6 +4,10 @@
 - My basic infos: 莊惟 資工碩一 s1156044
 - This repo would be my learning base for the Data Structure course (course id: CS203A)
 
+## 目錄
+- 筆記
+- 作業
+
 ## 筆記
 Notion 下載 pdf<br>
 如果點進連結後顯示不出來，可以重新整理
