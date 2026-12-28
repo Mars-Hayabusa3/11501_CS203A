@@ -10,7 +10,9 @@
 
 ## 筆記
 Notion 下載 pdf<br>
+建議使用電腦查看，手機版 browser 可能會跑不動<br>
 如果點進連結後顯示不出來，可以重新整理
+
 - Week 01: ABCs 1
   - https://github.com/Mars-Hayabusa3/11501_CS203A/blob/main/%E8%B3%87%E6%96%99%E7%B5%90%E6%A7%8B_-_%E5%85%83%E6%99%BA_-_ABCs.pdf
 - Week 02: ABCs 2
@@ -37,10 +39,9 @@ Notion 下載 pdf<br>
   - https://github.com/Mars-Hayabusa3/11501_CS203A/blob/main/%E8%B3%87%E6%96%99%E7%B5%90%E6%A7%8B_-_Graph_and_Minimum_Spanning_Tree.pdf
 - Week 17: Graph: Shortest Path (Dijkstra & Bellman-Ford) + Arithmetic Tree
   - https://github.com/Mars-Hayabusa3/11501_CS203A/blob/main/%E8%B3%87%E6%96%99%E7%B5%90%E6%A7%8B_-_Graph_-_Shortest_Path_(Dijkstra__Bellman-Ford)__Arithmetic_Tree.pdf
-
 <br><br>
-<small>Week 04, 08 休假<small><br>
-<small>Week 09, 16 期中期末考<small>
+Week 04, 08 休假<br>
+Week 09, 16 期中期末考
 
 ## 作業
 - 作業一：個人網站
