@@ -6,10 +6,12 @@
 
 ## 筆記
 <small>Notion 下載 pdf</small>
-- Week 01:
+- Week 01: ABCs 1
+-- https://github.com/Mars-Hayabusa3/11501_CS203A/blob/main/%E8%B3%87%E6%96%99%E7%B5%90%E6%A7%8B_-_%E5%85%83%E6%99%BA_-_ABCs.pdf
 - Week 02:
-- Week 03:
-- Week 05:
+-- https://github.com/Mars-Hayabusa3/11501_CS203A/blob/main/%E8%B3%87%E6%96%99%E7%B5%90%E6%A7%8B_-_%E5%85%83%E6%99%BA_-_ABCs_2.pdf
+- Week 03: https://github.com/Mars-Hayabusa3/11501_CS203A/blob/main/%E8%B3%87%E6%96%99%E7%B5%90%E6%A7%8B_-_%E5%85%83%E6%99%BA_-_ABCs_2.pdf
+- Week 05: https://github.com/Mars-Hayabusa3/11501_CS203A/blob/main/%E8%B3%87%E6%96%99%E7%B5%90%E6%A7%8B_-_%E5%85%83%E6%99%BA_-_Array__Basic_Sort.pdf
 - Week 06:
 - Week 07:
 - Week 10:
