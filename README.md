@@ -5,13 +5,22 @@
 - This repo would be my learning base for the Data Structure course (course id: CS203A)
 
 ## 筆記
-- Week 1:
-- Week 2:
-- Week 3:
-- Week 4:
-- Week 6:
-- 
-- Notion 下載 pdf (預定)
+<small>Notion 下載 pdf</small>
+- Week 01:
+- Week 02:
+- Week 03:
+- Week 05:
+- Week 06:
+- Week 07:
+- Week 10:
+- Week 11:
+- Week 12:
+- Week 13:
+- Week 14:
+- Week 15:
+- Week 17:
+<small>Week 04, 08 休假<small>
+<small>Week 09, 16 期中期末考<small>
 
 ## 作業
 - 作業一：個人網站
