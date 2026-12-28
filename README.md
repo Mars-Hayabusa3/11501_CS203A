@@ -9,8 +9,7 @@
 - 作業
 
 ## 筆記
-Notion 下載 pdf<br>
-建議使用電腦查看，手機版 browser 可能會跑不動<br>
+Notion 筆記匯出 pdf。建議使用電腦查看，手機版 browser 可能會跑不動<br>
 如果點進連結後顯示不出來，可以重新整理
 
 - Week 01: ABCs 1
