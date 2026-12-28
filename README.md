@@ -44,5 +44,6 @@ Notion 下載 pdf<br>
 
 ## 作業
 - 作業一：個人網站
-  https://mars-hayabusa3.github.io/
+  - https://mars-hayabusa3.github.io/
 - 作業二：Hash Table
+  - https://github.com/Mars-Hayabusa3/11501_CS203A/blob/main/HW2_Hash_Table.pdf 
